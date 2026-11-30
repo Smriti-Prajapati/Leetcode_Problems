@@ -1,5 +1,5 @@
 class Cashier {
-//cretae private variables
+//create private variables
 private:
     int n;
     int discount;
