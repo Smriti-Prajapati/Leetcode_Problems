@@ -4,7 +4,7 @@ private:
     int n;
     int discount;
     int customerCount;
-    //so we will create a inordered_map
+    //so we will create a unordered_map
     unordered_map<int,int> priceMap;
 public:
     Cashier(int n, int discount, vector<int>& products, vector<int>& prices) {
