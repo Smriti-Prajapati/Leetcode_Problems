@@ -1,13 +1,13 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        //dutch national flag algorithm
+        //create three pointers
         int low=0;
         int mid=0;
         int high=nums.size()-1;
         while(mid<=high){
             if(nums[mid]==0){
-                swap(nums[low],nums[mid]);
+                swap(nums[mid],nums[low]);
                 low++;
                 mid++;
             }
