@@ -1,9 +1,8 @@
 class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
-        //create a unordered_map
         unordered_map<string, vector<string>> mpp;
-        for(string s:strs){
+        for(string s: strs){
             string key=s;
             sort(key.begin(),key.end());
             mpp[key].push_back(s);
