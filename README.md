@@ -146,6 +146,7 @@ A collection of LeetCode questions!
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2418-sort-the-people](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -343,6 +344,7 @@ A collection of LeetCode questions!
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2295-replace-elements-in-an-array](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2418-sort-the-people](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2418-sort-the-people) |
 | [2747-count-zero-request-servers](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -972,6 +974,7 @@ A collection of LeetCode questions!
 | [1260-shift-2d-grid](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3498-reverse-degree-of-a-string) |
