@@ -139,6 +139,7 @@ A collection of LeetCode questions!
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1872-stone-game-viii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions!
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1301-number-of-paths-with-max-score](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1301-number-of-paths-with-max-score) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -810,6 +812,7 @@ A collection of LeetCode questions!
 | [1254-number-of-closed-islands](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1267-count-servers-that-communicate) |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
+| [1992-find-all-groups-of-farmland](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2685-count-the-number-of-complete-components](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -878,6 +881,7 @@ A collection of LeetCode questions!
 | [1202-smallest-string-with-swaps](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2685-count-the-number-of-complete-components](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2685-count-the-number-of-complete-components) |
