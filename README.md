@@ -709,6 +709,7 @@ A collection of LeetCode questions!
 | [0258-add-digits](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1380,4 +1381,8 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
