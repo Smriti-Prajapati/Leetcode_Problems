@@ -878,6 +878,7 @@ A collection of LeetCode questions!
 | [0832-flipping-an-image](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1386-cinema-seat-allocation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [2595-number-of-even-and-odd-bits](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2595-number-of-even-and-odd-bits) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3513-number-of-unique-xor-triplets-i) |
