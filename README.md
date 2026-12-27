@@ -714,6 +714,7 @@ A collection of LeetCode questions!
 | [0268-missing-number](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0273-integer-to-english-words) |
 | [0319-bulb-switcher](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0319-bulb-switcher) |
+| [0372-super-pow](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0372-super-pow) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -813,6 +814,7 @@ A collection of LeetCode questions!
 | [0190-reverse-bits](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0347-top-k-frequent-elements) |
+| [0372-super-pow](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0372-super-pow) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
@@ -1392,4 +1394,12 @@ A collection of LeetCode questions!
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0319-bulb-switcher) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Smriti-Prajapati/Leetcode_Problems/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
