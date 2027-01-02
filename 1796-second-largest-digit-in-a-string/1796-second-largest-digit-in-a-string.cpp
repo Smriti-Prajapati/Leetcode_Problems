@@ -6,7 +6,6 @@ public:
         for(char ch:s){
             if(isdigit(ch)){
                 int digit=ch-'0';
-            
                 if(digit>largest){
                     secondLargest=largest;
                     largest=digit;
